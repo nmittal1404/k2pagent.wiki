@@ -1,14 +1,9 @@
 1. Download Agent [here](https://github.com/nmittal1404/k2pagent/raw/master/k2pagent.zip)
-
-2. unzip downloaded agent to any location say k2p. 
-
-3. Make sure "java -version" command works in your environment and it return version >= 1.8. If required version is not available, then download (https://java.com/en/download/) and install it. You may have to add path to java bin directory in your PATH if it is not already present.
-
-4. Go to https://kloud2premise.appspot.com/agent/new and generate new agent init key.
-
-5. Copy the configurations shown on UI and paste them in k2p/config/k2p.properties
-
-6. Start agent: k2p/bin/k2p start (user k2p/bin/k2p.bat start for windows)
+1. Unzip downloaded agent to any location (say k2p). 
+1. Make sure `java -version` command works in your environment and it return `version >= 1.8`. If required version is not available, then [download](https://java.com/en/download/) and install it. You may have to add path to java bin directory in your `PATH` if it is not already present.
+1. Go to [Add New Agent](https://kloud2premise.appspot.com/agent/new) page to add new agent.
+1. Copy the configurations shown on UI and paste them in `k2p/config/k2p.properties`.
+1. Start agent: `bin/k2p start` (use `bin/k2p.bat start` for windows)
 
 7. Open another terminal and add task: Execute k2p/bin/k2p addTask k2p/doc/task.json. It will create a task with name myFirstTask on https://kloud2premise.appspot.com/task/list. This task will print the content of agent's bin directory. You can directly create task from the kloud2premise UI as well.
 
